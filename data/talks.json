@@ -1,0 +1,38 @@
+[
+  {
+    "title": "The Future of JavaScript Frameworks",
+    "speakers": ["Jane Doe"],
+    "categories": ["JavaScript", "Web Development"],
+    "description": "A deep dive into the trends and future of popular JavaScript frameworks like React, Vue, and Svelte."
+  },
+  {
+    "title": "Building Scalable APIs with GraphQL",
+    "speakers": ["John Smith", "Peter Jones"],
+    "categories": ["API", "GraphQL", "Backend"],
+    "description": "Learn how to design and build scalable and efficient APIs using GraphQL, with examples in Node.js."
+  },
+  {
+    "title": "DevOps in a Serverless World",
+    "speakers": ["Emily White"],
+    "categories": ["DevOps", "Serverless", "Cloud"],
+    "description": "Exploring the challenges and best practices for implementing DevOps pipelines for serverless applications."
+  },
+  {
+    "title": "Machine Learning for Web Developers",
+    "speakers": ["David Green"],
+    "categories": ["Machine Learning", "AI", "Web Development"],
+    "description": "An introduction to integrating machine learning models into web applications without being a data scientist."
+  },
+  {
+    "title": "The Art of Defensive CSS",
+    "speakers": ["Sarah Brown", "Michael Black"],
+    "categories": ["CSS", "Frontend"],
+    "description": "Techniques and strategies for writing CSS that is robust, maintainable, and resilient to unexpected content."
+  },
+  {
+    "title": "Cybersecurity in the Modern Age",
+    "speakers": ["Chris Blue"],
+    "categories": ["Cybersecurity", "Security"],
+    "description": "An overview of the current cybersecurity landscape and how developers can protect their applications from common threats."
+  }
+]
